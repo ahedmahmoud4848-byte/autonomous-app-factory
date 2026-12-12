@@ -1,0 +1,5 @@
+[
+  {"id": "spec_core", "type": "spec", "title": "Core Pipeline Spec"},
+  {"id": "code_worker", "type": "code", "title": "Worker Module"},
+  {"id": "release_pkg", "type": "release", "title": "Release Package"}
+]

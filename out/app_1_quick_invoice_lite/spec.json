@@ -1,0 +1,14 @@
+{
+  "run": 1,
+  "generated_at": "2026-12-12T19:51:03.408584+00:00",
+  "app_slug": "quick_invoice_lite",
+  "complexity_tier": "lite",
+  "title": "Quick Invoice Generator",
+  "description": "Lightweight CLI/web tool to create itemized invoices and export JSON/TXT.",
+  "entry_point": "app.py",
+  "outputs": [
+    "README.md",
+    "spec.json",
+    "app.py"
+  ]
+}
