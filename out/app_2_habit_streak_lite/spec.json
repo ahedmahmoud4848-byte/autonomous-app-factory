@@ -1,0 +1,14 @@
+{
+  "run": 2,
+  "generated_at": "2026-12-12T20:27:20.584670+00:00",
+  "app_slug": "habit_streak_lite",
+  "complexity_tier": "lite",
+  "title": "Daily Habit Streak Tracker",
+  "description": "Minimal habit counter with streaks, completion log, and daily summary.",
+  "entry_point": "app.py",
+  "outputs": [
+    "README.md",
+    "spec.json",
+    "app.py"
+  ]
+}
