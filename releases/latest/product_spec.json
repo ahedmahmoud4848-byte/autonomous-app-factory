@@ -1,17 +1,17 @@
 {
-  "run_id": "run_20261214_1449_5369812c",
-  "generated_at_utc": "2026-12-14T14:49:24.513530Z",
-  "product_name": "FocusPulse Timer",
-  "summary": "Minimalist session timer and distraction log",
+  "run_id": "run_20261214_1630_79887a4a",
+  "generated_at_utc": "2026-12-14T16:30:46.561913Z",
+  "product_name": "PocketHabit Ledger",
+  "summary": "Lightweight daily streak and milestone tracker",
   "complexity_tier": "complex",
   "target_platforms": [
     "android",
     "web"
   ],
   "modules": [
-    "timer",
-    "sessions",
-    "stats",
+    "habits",
+    "streaks",
+    "reminders",
     "ads"
   ],
   "monetization": {
