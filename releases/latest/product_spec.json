@@ -1,23 +1,24 @@
 {
-  "run_id": "run_20261217_1349_645ad3f3",
-  "generated_at_utc": "2026-12-17T13:49:31.105731Z",
-  "product_name": "QueryCraft Lab",
-  "summary": "Offline prompt and regex rule tester with presets",
-  "complexity_tier": "lite",
+  "run_id": "run_20261217_1440_d7b6acb4",
+  "generated_at_utc": "2026-12-17T14:40:18.490264Z",
+  "product_name": "FocusPulse Timer",
+  "summary": "Minimalist session timer and distraction log",
+  "complexity_tier": "complex",
   "target_platforms": [
-    "web",
-    "android-lite"
+    "android",
+    "web"
   ],
   "modules": [
-    "templates",
-    "tester",
-    "history",
-    "export"
+    "timer",
+    "sessions",
+    "stats",
+    "ads"
   ],
   "monetization": {
     "admob_enabled": false,
     "ad_placements": [
-      "banner_bottom"
+      "banner_top",
+      "interstitial_milestone"
     ]
   }
 }
