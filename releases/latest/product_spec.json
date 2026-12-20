@@ -1,24 +1,23 @@
 {
-  "run_id": "run_20261220_1744_c86f8eea",
-  "generated_at_utc": "2026-12-20T17:44:50.909178Z",
-  "product_name": "PocketHabit Ledger",
-  "summary": "Lightweight daily streak and milestone tracker",
-  "complexity_tier": "complex",
+  "run_id": "run_20261220_1839_56360ac9",
+  "generated_at_utc": "2026-12-20T18:39:27.955154Z",
+  "product_name": "SheetSnap Converter",
+  "summary": "Structured CSV and JSON batch validator and exporter",
+  "complexity_tier": "lite",
   "target_platforms": [
-    "android",
-    "web"
+    "web",
+    "android-lite"
   ],
   "modules": [
-    "habits",
-    "streaks",
-    "reminders",
-    "ads"
+    "parser",
+    "schema",
+    "export",
+    "reports"
   ],
   "monetization": {
     "admob_enabled": false,
     "ad_placements": [
-      "banner_top",
-      "interstitial_milestone"
+      "banner_bottom"
     ]
   }
 }
