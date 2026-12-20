@@ -1,6 +1,6 @@
 {
-  "run_id": "run_20261220_0140_d1e3d81b",
-  "generated_at_utc": "2026-12-20T01:40:47.840972Z",
+  "run_id": "run_20261220_0229_cef60b5b",
+  "generated_at_utc": "2026-12-20T02:29:58.595402Z",
   "product_name": "QueryCraft Lab",
   "summary": "Offline prompt and regex rule tester with presets",
   "complexity_tier": "lite",
