@@ -1,23 +1,24 @@
 {
-  "run_id": "run_20261221_1245_edc3e6b9",
-  "generated_at_utc": "2026-12-21T12:45:43.117126Z",
-  "product_name": "SheetSnap Converter",
-  "summary": "Structured CSV and JSON batch validator and exporter",
-  "complexity_tier": "lite",
+  "run_id": "run_20261221_1353_cf98d93c",
+  "generated_at_utc": "2026-12-21T13:53:05.100543Z",
+  "product_name": "FocusPulse Timer",
+  "summary": "Minimalist session timer and distraction log",
+  "complexity_tier": "complex",
   "target_platforms": [
-    "web",
-    "android-lite"
+    "android",
+    "web"
   ],
   "modules": [
-    "parser",
-    "schema",
-    "export",
-    "reports"
+    "timer",
+    "sessions",
+    "stats",
+    "ads"
   ],
   "monetization": {
     "admob_enabled": false,
     "ad_placements": [
-      "banner_bottom"
+      "banner_top",
+      "interstitial_milestone"
     ]
   }
 }
