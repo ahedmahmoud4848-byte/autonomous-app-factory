@@ -1,24 +1,23 @@
 {
-  "run_id": "run_20261222_0040_3353ddee",
-  "generated_at_utc": "2026-12-22T00:40:55.386145Z",
-  "product_name": "PocketHabit Ledger",
-  "summary": "Lightweight daily streak and milestone tracker",
-  "complexity_tier": "complex",
+  "run_id": "run_20261222_0154_97768de3",
+  "generated_at_utc": "2026-12-22T01:54:26.970149Z",
+  "product_name": "QueryCraft Lab",
+  "summary": "Offline prompt and regex rule tester with presets",
+  "complexity_tier": "lite",
   "target_platforms": [
-    "android",
-    "web"
+    "web",
+    "android-lite"
   ],
   "modules": [
-    "habits",
-    "streaks",
-    "reminders",
-    "ads"
+    "templates",
+    "tester",
+    "history",
+    "export"
   ],
   "monetization": {
     "admob_enabled": false,
     "ad_placements": [
-      "banner_top",
-      "interstitial_milestone"
+      "banner_bottom"
     ]
   }
 }
