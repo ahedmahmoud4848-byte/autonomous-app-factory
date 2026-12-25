@@ -1,6 +1,6 @@
 {
-  "run_id": "run_20261225_1238_f234a55d",
-  "generated_at_utc": "2026-12-25T12:38:59.706540Z",
+  "run_id": "run_20261225_1346_7cba1425",
+  "generated_at_utc": "2026-12-25T13:46:49.780955Z",
   "product_name": "SheetSnap Converter",
   "summary": "Structured CSV and JSON batch validator and exporter",
   "complexity_tier": "lite",
