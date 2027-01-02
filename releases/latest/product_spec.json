@@ -1,18 +1,18 @@
 {
-  "run_id": "run_20270102_0029_6bac14d3",
-  "generated_at_utc": "2027-01-02T00:29:24.350118Z",
-  "product_name": "QueryCraft Lab",
-  "summary": "Offline prompt and regex rule tester with presets",
+  "run_id": "run_20270102_0730_bdb5e4f1",
+  "generated_at_utc": "2027-01-02T07:30:37.717185Z",
+  "product_name": "SheetSnap Converter",
+  "summary": "Structured CSV and JSON batch validator and exporter",
   "complexity_tier": "lite",
   "target_platforms": [
     "web",
     "android-lite"
   ],
   "modules": [
-    "templates",
-    "tester",
-    "history",
-    "export"
+    "parser",
+    "schema",
+    "export",
+    "reports"
   ],
   "monetization": {
     "admob_enabled": false,
